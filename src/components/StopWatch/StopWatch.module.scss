@@ -1,0 +1,11 @@
+@use '../../styles/settings.scss' as s;
+
+.stopWatch {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  background-color: s.$color-dark;
+  color: s.$color-light;
+  padding: 2rem;
+}

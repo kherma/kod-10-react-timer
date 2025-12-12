@@ -1,5 +1,11 @@
+import StopWatch from './components/StopWatch/StopWatch';
+
 const App = () => {
-  return <h1>Hello App</h1>;
+  return (
+    <div>
+      <StopWatch />
+    </div>
+  );
 };
 
 export default App;
